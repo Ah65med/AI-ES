@@ -7,6 +7,13 @@ emergency vehicles through a city road network.
 
 Built as an Artificial Intelligence course project.
 
+## Contributors
+
+- [@hassan](https://github.com/hassan-069)
+- [@ahmed](https://github.com/Ah65med)
+- [@neha](https://github.com/nehalq)
+- [@shayan](https://github.com/sfxdeve)
+
 ## Modules
 
 ### Module 1 — Object Detection (`module1-object-classifier.ipynb`)
